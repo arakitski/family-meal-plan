@@ -681,9 +681,9 @@
       <div class="shop-header-card">
         <div class="shop-top-row">
           <div>
-            <h2 style="font-size:1.15rem;font-weight:800;margin-bottom:3px;">🛒 Покупки: 📦 Auchan (Вс 17–21) · 🚗 Kaufland (Пн) · 🛍️ Carrefour у работы</h2>
+            <h2 style="font-size:1.15rem;font-weight:800;margin-bottom:3px;">🛒 Покупки на Пн–Пт (14–18 дек): 📦 Auchan (Вс 17–21) + 🚗 Kaufland (Пн)</h2>
             <p style="font-size:13px;color:var(--muted);">
-              Тяжёлое и бакалея — в <strong>доставку Auchan</strong>; свежак на Пн–Ср — в <strong>Kaufland</strong>; свежий лосось, стейки, зелень и авокадо на Пт–Вс — в <strong>Carrefour у Varso</strong> по дороге домой (ничего не вянет и не морозится зря!).
+              Только на рабочую неделю <strong>Пн–Пт</strong> — на Сб 19 и Вс 20 сделаем отдельный свежий заказ Auchan в пятницу! Нажми 🔍 для поиска на <strong>zakupy.auchan.pl</strong>.
             </p>
           </div>
           <div class="btn-row">
@@ -1081,55 +1081,50 @@
         ]
       },
       {
-        cat: '🛍️ CARREFOUR у работы (Чт/Пт — свежак на выходные, без заморозки!)',
+        cat: '📦 AUCHAN (Вс 13.12, 17–21): Яйца, молочка и завтрак (Пн–Пт)',
         items: [
-          { id: 'c1', pl: 'Łosoś atlantycki filet bez skóry', ru: 'Свежайший лосось прямо под су-вид в Сб 19.12 (не морозить!)', qty: '600 г' },
-          { id: 'c2', pl: 'Stek z polędwicy wołowej / indyka', ru: 'Свежий постный стейк на обед Вс 20.12', qty: '600 г' },
-          { id: 'c3', pl: 'Awokado Hass + Pomidorki + Mix sałat + Kolendra', ru: 'Свежие овощи/зелень на Пт–Вс (чтобы не вяли с воскресенья!)', qty: '2 авокадо + зелень' },
-          { id: 'c4', pl: 'Ogórki świeże (добор при необходимости)', ru: 'Свежий огурец Марку на выходные', qty: '500 г' }
+          { id: 'd1', pl: 'Jaja L ściółkowe', ru: 'Яйца L (дома 4 шт. → +10–12 шт. хватит на Пн–Пт с запасом)', qty: '10–12 шт.' },
+          { id: 'd2', pl: 'Białko jaj płynne w butelce', ru: 'Жидкие яичные белки (0 г SFA для омлетов Саши!)', qty: '1–2 × 500 мл' },
+          { id: 's5', pl: 'Łosoś wędzony plastry', ru: 'Лосось слабосолёный/копчёный в вакууме (завтраки Пн и Пт)', qty: '2 × 100 г' },
+          { id: 'd3', pl: 'Skyr naturalny Piątnica', ru: 'Skyr натуральный (дома уже 2×450 г — докупить немного)', qty: '3–4 × 150 г' },
+          { id: 'd6', pl: 'Jogurt naturalny gęsty 0-2%', ru: 'Густой йогурт 0–2% (лимонный соус Пн + Шкмерули Вт+Ср)', qty: '1 × 400 г' },
+          { id: 'd7', pl: 'Mleko 1,5% lub Napój owsiany bez cukru', ru: 'Молоко (Кате/Марку и в пюре, если открытое закончится)', qty: '1 л' }
         ]
       },
       {
-        cat: '📦 AUCHAN (Вс 13.12, 17–21): Яйца, молочка и завтрак на Пн',
+        cat: '📦 AUCHAN (Вс 13.12, 17–21): Овощи и фрукты (только на Пн–Пт!)',
         items: [
-          { id: 'd1', pl: 'Jaja L ściółkowe', ru: 'Яйца L (дома всего 4 шт.! Нужны уже в Пн 07:30 Марку)', qty: '20 шт.' },
-          { id: 'd2', pl: 'Białko jaj płynne w butelce', ru: 'Жидкие яичные белки (0 г SFA для омлетов Саши!)', qty: '2 × 500 мл' },
-          { id: 's5', pl: 'Łosoś wędzony plastry', ru: 'Лосось слабосолёный/копчёный в вакууме (завтраки Пн/Пт/Сб)', qty: '2–3 × 100 г' },
-          { id: 'd3', pl: 'Skyr naturalny Piątnica', ru: 'Skyr натуральный (дома уже 2×450 г — докупить немного)', qty: '4 × 150 г' },
-          { id: 'd6', pl: 'Jogurt naturalny gęsty 0-2%', ru: 'Густой йогурт 0–2% (на соус Шкмерули Вт+Ср)', qty: '1 × 400 г' },
-          { id: 'd7', pl: 'Mleko 1,5% lub Napój owsiany bez cukru', ru: 'Молоко (Кате/Марку и в блины/пюре)', qty: '1 л' }
-        ]
-      },
-      {
-        cat: '📦 AUCHAN (Вс 13.12, 17–21): Тяжёлые овощи и фрукты',
-        items: [
-          { id: 'v1', pl: 'Ogórki świeże', ru: 'Свежие огурцы Марку на Пн–Чт (остальное доберём в Carrefour)', qty: '700 г' },
-          { id: 'v2', pl: 'Ziemniaki żółte', ru: 'Картофель (тяжёлое в доставку! Пюре Пн + Вс)', qty: '2.0–2.5 кг' },
-          { id: 'v3', pl: 'Bataty', ru: 'Батат (запечь к лососю терияки Сб)', qty: '700 г' },
-          { id: 'v6', pl: 'Mix sałat + Koperek świeży', ru: 'Салат + укроп на Пн–Ср (свежую порцию на Пт–Вс возьмём в Carrefour)', qty: '1 уп. + 1 пучок' },
+          { id: 'v1', pl: 'Ogórki świeże', ru: 'Свежие огурцы Марку на Пн–Пт', qty: '700–800 г' },
+          { id: 'v2', pl: 'Ziemniaki żółte', ru: 'Картофель (на мягкое пюре Пн + запас)', qty: '1.5 кг' },
+          { id: 'v5', pl: 'Pomidorki koktajlowe', ru: 'Томаты черри (Кате и Саше на Пн–Пт)', qty: '250–300 г' },
+          { id: 'v6', pl: 'Mix sałat + Koperek + Kolendra', ru: 'Салат + укроп/кинза (строго отдельно взрослым)', qty: '1 уп. + зелень' },
           { id: 'v7', pl: 'Cytryna + Limonka', ru: 'Лимон (2 шт.) + лайм (1 шт.) — чеснок уже дома!', qty: '3 шт.' },
-          { id: 'f1', pl: 'Awokado Hass ready to eat', ru: '1–2 спелых авокадо на Пн–Ср (ещё 2 свежих возьмём в Carrefour в Чт/Пт)', qty: '1–2 шт.' },
-          { id: 'f2', pl: 'Banany', ru: 'Бананы', qty: '6 шт.' },
-          { id: 'f3', pl: 'Jabłka', ru: 'Яблоки', qty: '1 кг' },
-          { id: 'f4', pl: 'Mus jabłkowy 100% bez cukru', ru: 'Яблочное пюре без сахара (Саше до Чт + блины)', qty: '2 шт.' },
-          { id: 'f5', pl: 'Borówki amerykańskie', ru: 'Голубика/ягоды к воскресным блинчикам и вареникам', qty: '1 уп.' }
+          { id: 'f1', pl: 'Awokado Hass ready to eat', ru: 'Спелое авокадо (Пн + Пт)', qty: '2 шт.' },
+          { id: 'f2', pl: 'Banany', ru: 'Бананы на Пн–Пт', qty: '4–5 шт.' },
+          { id: 'f3', pl: 'Jabłka', ru: 'Яблоки', qty: '500–700 г' },
+          { id: 'f4', pl: 'Mus jabłkowy 100% bez cukru', ru: 'Яблочное пюре без сахара (Саше до Чт)', qty: '2 шт.' }
         ]
       },
       {
         cat: '📦 AUCHAN (Вс 13.12, 17–21): Бакалея, специи и анти-LDL',
         items: [
-          { id: 'g2', pl: 'Fasola czerwona w puszce', ru: 'Красная фасоль (мекс. боул — растворимая клетчатка!)', qty: '2 банки' },
-          { id: 'g3', pl: 'Kukurydza konserwowa', ru: 'Кукуруза (Марку и Кате в мекс. боул)', qty: '1 банка' },
-          { id: 'g4', pl: 'Sos Teriyaki Kikkoman', ru: 'Соус терияки к лососю Сб (соевый уже есть)', qty: '1 бут.' },
-          { id: 'g5', pl: 'Przyprawa Chmeli Suneli + Kmin rzymski', ru: 'Хмели-сунели (Грузия) + кумин (Мексика)', qty: 'по 1 уп.' },
-          { id: 'g11', pl: 'Mąka pszenna / orkiszowa', ru: 'Мука на воскресные блинчики и ленивые вареники', qty: '1 кг' },
-          { id: 'g7', pl: 'Chleb żytni 100% pełnoziarnisty', ru: 'Цельнозерновой ржаной хлеб (тосты с Пт + Марку)', qty: '1 буханка' },
+          { id: 'g2', pl: 'Fasola czerwona w puszce', ru: 'Красная фасоль (пятничный боул Саше — против LDL!)', qty: '2 банки' },
+          { id: 'g3', pl: 'Kukurydza konserwowa', ru: 'Кукуруза (Марку и Кате в пятничный боул)', qty: '1 банка' },
+          { id: 'g5', pl: 'Przyprawa Chmeli Suneli + Kmin rzymski', ru: 'Хмели-сунели (Грузия Вт) + кумин (боул Пт)', qty: 'по 1 уп.' },
+          { id: 'g7', pl: 'Chleb żytni 100% pełnoziarnisty', ru: 'Цельнозерновой ржаной хлеб (Марку + тосты с Пт)', qty: '1 буханка' },
           { id: 'g9', pl: 'Łuska babki jajowatej', ru: 'Псиллиум (10 г/день против LDL! Часть отнести в офис)', qty: '200 г' }
+        ]
+      },
+      {
+        cat: '🗓️ ОТЛОЖЕНО на заказ Auchan в Пятницу 18.12 (под Сб–Вс 19–20 дек)',
+        items: [
+          { id: 'w1', pl: 'Łosoś filet 600 г + Bataty + Sos Teriyaki', ru: 'На ужин Сб 19.12 (свежайший заказ в пятницу!)', qty: 'заказ Пт' },
+          { id: 'w2', pl: 'Stek 600 г + Mąka + Borówki + Jaja + Ogórki', ru: 'На Вс 20.12 (блинчики/ленивые вареники + стейки)', qty: 'заказ Пт' }
         ]
       }
     ];
 
-    const STORAGE_KEY = 'rakitski_shop_3stores_dec12_v5';
+    const STORAGE_KEY = 'rakitski_shop_mon_fri_dec14_v6';
     let checkedMap = {};
     try { checkedMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
 
